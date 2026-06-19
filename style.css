@@ -1,0 +1,66 @@
+body{ text-align:center; font-family:Arial; } input{padding:10px;} button{padding:10px;}body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7f6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+input {
+    display: block;
+    width: 200px;
+    padding: 10px;
+    margin: 10px auto;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+button:hover {
+    background-color: #45a049;
+}
+
+h2 {
+    color: #333;
+    margin-top: 20px;
+}<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="style.css">
+    <title>Student Result</title>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Student Result Calculator</h1>
+        <input id="m1" placeholder="Subject 1">
+        <input id="m2" placeholder="Subject 2">
+        <input id="m3" placeholder="Subject 3">
+        
+        <button onclick="showResult()">Calculate</button>
+        <h2 id="answer"></h2>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
